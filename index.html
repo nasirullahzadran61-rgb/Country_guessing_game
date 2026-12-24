@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country guessing</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB5PSIuOWVtIiBmb250LXNpemU9IjkwIj7wn4yNPC90ZXh0Pjwvc3ZnPg==">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+
+</head>
+<body>
+    <div class="game-card">
+        <div class="top-bar">
+            <input type="text" id="username-input" placeholder="Enter username...">
+             <div class="stats">
+                <span id="hearts">❤️ ❤️ ❤️</span>
+                <span id="score">Score: 0</span>
+             </div>
+        </div>
+        <div class="clue-box">
+            <span id="clue-type">Loading...</span>
+            <p id="clue-hint"></p>
+        </div>
+        <div class="controls">
+            <input type="text" id="guess-input" placeholder="Type a country...">
+            <button id="guess-btn" py-click="submit_guess">Guess</button>
+            <button id="hint-btn" py-click="use_hint">Hint</button>
+        </div>
+        <p id="feedback"></p>
+        <button id="restart-btn" style="display: none;">Play again</button>
+        <div class="leaderboard">
+        <h3>🏆 leaderboard</h3>
+        <ol id="leaderboard-list"></ol>
+        </div>
+    </div>
+    <script type="py" src="./web_game.py" config='{"files": {"./countries.json": ""}}'></script>
+</body>
+</html>

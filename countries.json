@@ -1,0 +1,4821 @@
+[
+  {
+    "name": "Afghanistan",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🪁🍇🐐🏔️"
+      },
+      {
+        "type": "History",
+        "hint": "Two colossal cliff-carved Buddhas watched over a Silk Road valley here for some 1,400 years until they were dynamited in 2001."
+      },
+      {
+        "type": "Fact",
+        "hint": "The national sport is polo's rowdier cousin, where riders wrestle over a headless goat carcass."
+      },
+      {
+        "type": "Fact",
+        "hint": "Deep blue lapis lazuli has been mined here for over 6,000 years, and some of it ended up on a pharaoh's funeral mask."
+      }
+    ]
+  },
+  {
+    "name": "Albania",
+    "aliases": [
+      "shqiperia",
+      "shqipëria"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦅🥧⛰️🏖️"
+      },
+      {
+        "type": "History",
+        "hint": "A paranoid communist dictator peppered the landscape with well over 100,000 concrete bunkers for an invasion that never came."
+      },
+      {
+        "type": "Politics",
+        "hint": "In 1967 the government officially declared this the world's first atheist state."
+      },
+      {
+        "type": "Fact",
+        "hint": "Order coffee with care: a nod can traditionally mean no, and a head shake yes."
+      }
+    ]
+  },
+  {
+    "name": "Algeria",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🦊🍲🏜️"
+      },
+      {
+        "type": "History",
+        "hint": "King Masinissa united the ancient horsemen of Numidia here after switching sides from Carthage to Rome."
+      },
+      {
+        "type": "Fact",
+        "hint": "It inherited the title of largest country on its continent when a neighbor to the southeast-ish split in two in 2011."
+      },
+      {
+        "type": "Fact",
+        "hint": "Prehistoric rock art in its desert shows cattle and giraffes roaming what is now bone-dry sand."
+      }
+    ]
+  },
+  {
+    "name": "Andorra",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "⛷️🛍️🏔️🚬"
+      },
+      {
+        "type": "History",
+        "hint": "In 1934 a Russian adventurer proclaimed himself king here, and reigned for barely more than a week before being arrested."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has two co-princes: a Spanish bishop and the president of France."
+      },
+      {
+        "type": "Fact",
+        "hint": "This mountain microstate has no airport and no railway station in its main towns, so bring good brakes."
+      }
+    ]
+  },
+  {
+    "name": "Angola",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🛢️💎🕺🦌"
+      },
+      {
+        "type": "History",
+        "hint": "Queen Nzinga spent decades outfoxing Portuguese colonizers, famously using an attendant as a chair during negotiations."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its flag sports a machete and half a cogwheel."
+      },
+      {
+        "type": "Fact",
+        "hint": "The giant sable antelope, feared lost during a long civil war, lives nowhere else and was rediscovered in the 2000s."
+      }
+    ]
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "aliases": [
+      "antigua",
+      "antigua & barbuda",
+      "barbuda"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏏⛵🍍🏝️"
+      },
+      {
+        "type": "History",
+        "hint": "A Georgian-era naval dockyard where a young Horatio Nelson served is now a UNESCO site full of yachts."
+      },
+      {
+        "type": "Fact",
+        "hint": "Tourism boasts there is a beach for every day of the year."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its territory includes an uninhabited rock that eccentric writers have claimed as their own literary kingdom."
+      }
+    ]
+  },
+  {
+    "name": "Argentina",
+    "aliases": [
+      "argentine republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "💃🥩🧉⚽"
+      },
+      {
+        "type": "History",
+        "hint": "During a 2001 economic meltdown it went through five presidents in about two weeks."
+      },
+      {
+        "type": "Fact",
+        "hint": "The world's first animated feature film was made here in 1917."
+      },
+      {
+        "type": "Fact",
+        "hint": "It holds both the highest peak and one of the lowest points in the Western Hemisphere."
+      }
+    ]
+  },
+  {
+    "name": "Armenia",
+    "aliases": [
+      "hayastan"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍑⛪♟️🫓"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "💪👨👨"
+      },
+      {
+        "type": "History",
+        "hint": "Around the year 301 it became the first state to adopt Christianity as its official religion."
+      },
+      {
+        "type": "Fact",
+        "hint": "Chess is a compulsory subject for young schoolchildren."
+      }
+    ]
+  },
+  {
+    "name": "Australia",
+    "aliases": [
+      "aus",
+      "oz"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦘🐨🏄🪃"
+      },
+      {
+        "type": "History",
+        "hint": "In 1932 soldiers with machine guns waged war on large flightless birds, and the birds arguably won."
+      },
+      {
+        "type": "Politics",
+        "hint": "Skipping a federal election can earn you a fine, but turning up often earns you a sizzling sausage."
+      },
+      {
+        "type": "Fact",
+        "hint": "A prime minister vanished while swimming in 1967, and a city later named a swimming pool after him."
+      }
+    ]
+  },
+  {
+    "name": "Austria",
+    "aliases": [
+      "österreich",
+      "osterreich"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🎻🏔️🍰🎿"
+      },
+      {
+        "type": "History",
+        "hint": "An Iron Age salt-mining village here gave its name to an entire early Celtic culture."
+      },
+      {
+        "type": "Politics",
+        "hint": "Permanent neutrality was written into its constitutional law in 1955 as Cold War occupiers packed up."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is home to the world's oldest continuously operating zoo, founded as an imperial menagerie in 1752."
+      }
+    ]
+  },
+  {
+    "name": "Azerbaijan",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🔥🛢️🫖🏎️"
+      },
+      {
+        "type": "History",
+        "hint": "Its short-lived 1918 republic gave women the vote, ahead of the United Kingdom's full equality and the United States."
+      },
+      {
+        "type": "Fact",
+        "hint": "It hosts a remarkably large share of the planet's mud volcanoes."
+      },
+      {
+        "type": "Fact",
+        "hint": "One hillside has been on fire for so long, fed by natural gas, that it is a tourist attraction."
+      }
+    ]
+  },
+  {
+    "name": "Bahamas",
+    "aliases": [
+      "the bahamas"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐷🏊🐚🏝️"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🐑😂👩‍👦"
+      },
+      {
+        "type": "History",
+        "hint": "Columbus made his first landfall in the Americas on one of these islands in 1492."
+      },
+      {
+        "type": "Fact",
+        "hint": "Pirates, Blackbeard among them, once ran their own rowdy 'republic' here."
+      }
+    ]
+  },
+  {
+    "name": "Bahrain",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦪🏎️🌴⛵"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🐑🌧️"
+      },
+      {
+        "type": "History",
+        "hint": "It was the heart of Dilmun, a Bronze Age trading civilization that did business with Mesopotamia."
+      },
+      {
+        "type": "Fact",
+        "hint": "A 25 km causeway links this island kingdom to Saudi Arabia."
+      }
+    ]
+  },
+  {
+    "name": "Bangladesh",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐅🐟🛺🏏"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "💥🎶➖"
+      },
+      {
+        "type": "History",
+        "hint": "Protesters died defending their mother tongue in 1952, inspiring a UNESCO day celebrated worldwide."
+      },
+      {
+        "type": "Fact",
+        "hint": "It shares the planet's largest mangrove forest, where big striped cats are strong swimmers."
+      }
+    ]
+  },
+  {
+    "name": "Barbados",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥃🐟🏏🎤"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "💈👨👨"
+      },
+      {
+        "type": "Politics",
+        "hint": "In 2021 it politely retired the British monarch and became a republic."
+      },
+      {
+        "type": "History",
+        "hint": "George Washington's only known trip abroad was here, where he caught smallpox."
+      }
+    ]
+  },
+  {
+    "name": "Belarus",
+    "aliases": [
+      "byelorussia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥔🦬🌲🚜"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🔔🅰️🦘"
+      },
+      {
+        "type": "History",
+        "hint": "At a hunting lodge in its primeval forest in 1991, three leaders signed the deal that declared the Soviet Union finished."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its security service never bothered to rebrand and is still called the KGB."
+      }
+    ]
+  },
+  {
+    "name": "Belgium",
+    "aliases": [
+      "belgië",
+      "belgique"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🧇🍟🍫🍺"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🔔🍬"
+      },
+      {
+        "type": "History",
+        "hint": "Napoleon met his final defeat on a muddy field here in 1815."
+      },
+      {
+        "type": "Politics",
+        "hint": "It went 541 days without a new elected government in 2010–11, and the trains kept running."
+      }
+    ]
+  },
+  {
+    "name": "Belize",
+    "aliases": [
+      "british honduras"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🤿🐆🥥🛕"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🔔🍃"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Maya city of Caracol, hidden in its jungle, once humbled the mighty Tikal."
+      },
+      {
+        "type": "Fact",
+        "hint": "A giant circular ocean sinkhole off its coast was made famous by Jacques Cousteau."
+      }
+    ]
+  },
+  {
+    "name": "Benin",
+    "aliases": [
+      "dahomey"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐍🥁🛖🌴"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🐝9️⃣"
+      },
+      {
+        "type": "History",
+        "hint": "The all-female warrior regiment of the Dahomey kingdom marched here and later inspired a Hollywood epic."
+      },
+      {
+        "type": "Fact",
+        "hint": "Vodun is so central to life that it gets its own national holiday."
+      }
+    ]
+  },
+  {
+    "name": "Bhutan",
+    "aliases": [
+      "druk yul"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐉🏹🌶️🏔️"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "👢🐜"
+      },
+      {
+        "type": "History",
+        "hint": "Television and the internet were not officially allowed in until 1999."
+      },
+      {
+        "type": "Politics",
+        "hint": "The government famously measures progress by Gross National Happiness."
+      }
+    ]
+  },
+  {
+    "name": "Bolivia",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦙🧂🎭⛰️"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🥣🌿🅰️"
+      },
+      {
+        "type": "History",
+        "hint": "It lost its coastline in a 19th-century war and still mourns it every March."
+      },
+      {
+        "type": "Fact",
+        "hint": "Despite being landlocked, it proudly keeps a navy."
+      }
+    ]
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "aliases": [
+      "bosnia",
+      "bosnia & herzegovina",
+      "bih"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌉☕🥟⛷️"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🧑‍💼🦵"
+      },
+      {
+        "type": "History",
+        "hint": "A 1914 assassination on one of its street corners lit the fuse for the First World War."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its presidency has three members who take turns in the chair."
+      }
+    ]
+  },
+  {
+    "name": "Botswana",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐘💎🛶🐄"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🤖🦢"
+      },
+      {
+        "type": "History",
+        "hint": "In 1895 three chiefs sailed to London and successfully lobbied to keep their lands out of Cecil Rhodes's company's hands."
+      },
+      {
+        "type": "Fact",
+        "hint": "Rain is so precious that the currency is named after it."
+      }
+    ]
+  },
+  {
+    "name": "Brazil",
+    "aliases": [
+      "brasil"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "⚽🎉🦜☕"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "👙🤒"
+      },
+      {
+        "type": "History",
+        "hint": "A European royal court fled Napoleon in 1808 and ran its whole empire from here."
+      },
+      {
+        "type": "Fact",
+        "hint": "One island off its coast is so crowded with venomous snakes that the public is banned."
+      }
+    ]
+  },
+  {
+    "name": "Brunei",
+    "aliases": [
+      "brunei darussalam"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🛢️🕌🛶🐒"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🍺👁️"
+      },
+      {
+        "type": "Politics",
+        "hint": "Its monarch also serves as prime minister and lives in a palace with nearly 1,800 rooms."
+      },
+      {
+        "type": "History",
+        "hint": "A 1962 revolt triggered emergency powers that have been renewed ever since."
+      }
+    ]
+  },
+  {
+    "name": "Bulgaria",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌹🥛🥗💃"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🐂🐌🅰️"
+      },
+      {
+        "type": "History",
+        "hint": "Scholars in its medieval empire developed the Cyrillic alphabet."
+      },
+      {
+        "type": "History",
+        "hint": "During the Second World War, public and political pressure stopped the deportation of about 48,000 Jewish citizens."
+      }
+    ]
+  },
+  {
+    "name": "Burkina Faso",
+    "aliases": [
+      "burkina",
+      "upper volta"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🎬🎭🐊🥁"
+      },
+      {
+        "type": "History",
+        "hint": "A young revolutionary leader renamed the country in 1984 with a phrase meaning roughly 'land of upright people'."
+      },
+      {
+        "type": "Fact",
+        "hint": "It hosts one of Africa's biggest film festivals, where the top prize is a golden stallion."
+      },
+      {
+        "type": "Fact",
+        "hint": "In one village pond, locals sit on sacred crocodiles and live to post about it."
+      }
+    ]
+  },
+  {
+    "name": "Burundi",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥁☕🦛🌄"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🥶🏃"
+      },
+      {
+        "type": "History",
+        "hint": "A centuries-old kingdom ruled by a mwami survived colonialism, only to be abolished in 1966."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its royal drummers, who balance huge drums on their heads, are recognized by UNESCO."
+      }
+    ]
+  },
+  {
+    "name": "Cabo Verde",
+    "aliases": [
+      "cape verde"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🎶🐢🏝️"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🚕🟢"
+      },
+      {
+        "type": "History",
+        "hint": "Its old settlement of Cidade Velha was the first European colonial town built in the tropics."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its most beloved singer, the 'Barefoot Diva', took its melancholy morna music worldwide."
+      }
+    ]
+  },
+  {
+    "name": "Cambodia",
+    "aliases": [
+      "kampuchea"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🛕💃🛺🍜"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "📷🧍"
+      },
+      {
+        "type": "History",
+        "hint": "The Khmer Empire engineered vast reservoirs to water what was among the largest cities of the preindustrial world."
+      },
+      {
+        "type": "Fact",
+        "hint": "A river feeding its great lake reverses direction every year."
+      }
+    ]
+  },
+  {
+    "name": "Cameroon",
+    "aliases": [
+      "cameroun"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "⚽🦍🌋🍤"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "📷🦘"
+      },
+      {
+        "type": "History",
+        "hint": "In 1986 a crater lake here burped a deadly cloud of carbon dioxide over sleeping villages."
+      },
+      {
+        "type": "Fact",
+        "hint": "A 38-year-old striker's corner-flag dance in 1990 made this team World Cup legends."
+      }
+    ]
+  },
+  {
+    "name": "Canada",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍁🏒🫎🥞"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🥫🅰️👨"
+      },
+      {
+        "type": "History",
+        "hint": "Norse explorers set up camp on its eastern edge about 500 years before Columbus sailed."
+      },
+      {
+        "type": "Fact",
+        "hint": "One small town built a UFO landing pad in 1967 and is still waiting politely."
+      }
+    ]
+  },
+  {
+    "name": "Central African Republic",
+    "aliases": [
+      "car",
+      "centrafrique"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐘🦋💎🌳"
+      },
+      {
+        "type": "History",
+        "hint": "A military ruler crowned himself emperor in a Napoleon-style ceremony complete with a giant eagle throne."
+      },
+      {
+        "type": "Fact",
+        "hint": "Forest elephants gather by the dozens in its famous Dzanga clearing."
+      },
+      {
+        "type": "Fact",
+        "hint": "Sango, a homegrown lingua franca, shares official status with French."
+      }
+    ]
+  },
+  {
+    "name": "Chad",
+    "aliases": [
+      "tchad"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🐄🏜️🐟"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "💪😎🗿"
+      },
+      {
+        "type": "History",
+        "hint": "A skull nicknamed Toumaï, about 7 million years old, was unearthed in its desert."
+      },
+      {
+        "type": "Fact",
+        "hint": "The great lake on its border shrank by around 90% in the late 20th century."
+      }
+    ]
+  },
+  {
+    "name": "Chile",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🗿🍷🔭🐧"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🌶️"
+      },
+      {
+        "type": "History",
+        "hint": "The most powerful earthquake ever recorded, magnitude 9.5, struck here in 1960."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is so long and skinny that it stretches from bone-dry desert to glaciers."
+      }
+    ]
+  },
+  {
+    "name": "China",
+    "aliases": [
+      "prc",
+      "people's republic of china"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐼🥟🐉🧧"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🍽️🏺"
+      },
+      {
+        "type": "History",
+        "hint": "Admiral Zheng He led enormous treasure fleets as far as East Africa in the early 1400s."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its national legislature, with nearly 3,000 deputies, is the largest in the world."
+      }
+    ]
+  },
+  {
+    "name": "Colombia",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "☕💐💃🦜"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "📞🐝🅰️"
+      },
+      {
+        "type": "History",
+        "hint": "A golden raft ritual by the Muisca people helped spark the legend of El Dorado."
+      },
+      {
+        "type": "Fact",
+        "hint": "A river here turns red, yellow and green thanks to an aquatic plant."
+      }
+    ]
+  },
+  {
+    "name": "Comoros",
+    "aliases": [
+      "the comoros"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌸🌋🐠🏝️"
+      },
+      {
+        "type": "History",
+        "hint": "It has weathered some 20 coups or attempted coups since independence in 1975."
+      },
+      {
+        "type": "Politics",
+        "hint": "To keep the peace, its constitution once rotated the presidency among its main islands."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its waters are a famous haunt of the coelacanth, a fish once thought extinct for 66 million years."
+      }
+    ]
+  },
+  {
+    "name": "Congo",
+    "aliases": [
+      "republic of the congo",
+      "congo-brazzaville",
+      "congo republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🕴️🎩🦍🌳"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🦹🟢"
+      },
+      {
+        "type": "History",
+        "hint": "During the Second World War it hosted the headquarters of Free France in Africa."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its 'sapeurs' turn dusty streets into runways with dazzling designer suits."
+      }
+    ]
+  },
+  {
+    "name": "Costa Rica",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦥☕🐸🌋"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "💰🍚"
+      },
+      {
+        "type": "History",
+        "hint": "After a 1948 civil war, its leader took a sledgehammer to a fortress wall and abolished the army."
+      },
+      {
+        "type": "Fact",
+        "hint": "'Pure life' serves as hello, goodbye and everything in between."
+      }
+    ]
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "aliases": [
+      "cote d'ivoire",
+      "ivory coast"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍫🐘⚽🎭"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🧥🐘🦷"
+      },
+      {
+        "type": "History",
+        "hint": "A football star dropped to his knees on live TV in 2005 to plead for an end to civil war."
+      },
+      {
+        "type": "Fact",
+        "hint": "It boasts a gigantic basilica that rivals or exceeds St. Peter's in size."
+      }
+    ]
+  },
+  {
+    "name": "Croatia",
+    "aliases": [
+      "hrvatska"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "👔🐕⛵🏰"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🐦‍⬛🌏"
+      },
+      {
+        "type": "History",
+        "hint": "The merchant republic of Ragusa on its coast banned the slave trade back in 1416."
+      },
+      {
+        "type": "Fact",
+        "hint": "The necktie traces its ancestry to scarves worn by this country's 17th-century mercenaries."
+      }
+    ]
+  },
+  {
+    "name": "Cuba",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🚗🎺🥃🚬"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🧊🅰️"
+      },
+      {
+        "type": "History",
+        "hint": "In 1961 an army of volunteer teachers fanned out across the countryside to wipe out illiteracy."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is home to the bee hummingbird, the smallest bird on Earth."
+      }
+    ]
+  },
+  {
+    "name": "Cyprus",
+    "aliases": [
+      "kypros",
+      "kibris"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🧀🍷🏖️🫒"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "😮‍💨📰"
+      },
+      {
+        "type": "History",
+        "hint": "It was such a major ancient source of one reddish metal that the metal's name comes from the island."
+      },
+      {
+        "type": "Politics",
+        "hint": "A UN buffer zone still slices across the island and straight through its largest city."
+      }
+    ]
+  },
+  {
+    "name": "Czechia",
+    "aliases": [
+      "czech republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍺🏰🤖🎎"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "✅🅰️"
+      },
+      {
+        "type": "History",
+        "hint": "In 1618 angry nobles tossed officials out of a castle window, helping ignite the Thirty Years' War."
+      },
+      {
+        "type": "Fact",
+        "hint": "A chemist here made early soft contact lenses using a contraption built from a children's construction set."
+      }
+    ]
+  },
+  {
+    "name": "Democratic People's Republic of Korea",
+    "aliases": [
+      "north korea",
+      "dprk"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🚀🎖️🤸🥬"
+      },
+      {
+        "type": "History",
+        "hint": "A captured US Navy spy ship from 1968 is still held here and shown off as a museum."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its founding leader holds the title of Eternal President despite dying in 1994."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has staged mass gymnastics shows with tens of thousands of performers and human-pixel backdrops."
+      }
+    ]
+  },
+  {
+    "name": "Democratic Republic of the Congo",
+    "aliases": [
+      "dr congo",
+      "drc",
+      "congo-kinshasa",
+      "zaire"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦍🌋🎸🌳"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🩺🦹🟢"
+      },
+      {
+        "type": "History",
+        "hint": "Uranium from its Shinkolobwe mine fed the Manhattan Project."
+      },
+      {
+        "type": "Fact",
+        "hint": "The okapi, a giraffe relative wearing zebra stockings, lives wild only here."
+      }
+    ]
+  },
+  {
+    "name": "Denmark",
+    "aliases": [
+      "danmark"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🧱🧜‍♀️🚲🥐"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🐻🕳️✔️"
+      },
+      {
+        "type": "History",
+        "hint": "A 10th-century king with a memorable tooth nickname later lent it to your wireless headphones' technology."
+      },
+      {
+        "type": "Fact",
+        "hint": "Unmarried people turning 25 risk being showered in cinnamon by their friends."
+      }
+    ]
+  },
+  {
+    "name": "Djibouti",
+    "aliases": [],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐫🧂🦈🚢"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "😲🍑"
+      },
+      {
+        "type": "Politics",
+        "hint": "Rival powers including the US and China rent military bases here, practically as neighbors."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its super-salty Lake Assal marks the lowest point in Africa."
+      }
+    ]
+  },
+  {
+    "name": "Dominica",
+    "aliases": [
+      "commonwealth of dominica"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦜♨️🐋🌿"
+      },
+      {
+        "type": "History",
+        "hint": "In 1980 it elected the Caribbean's first female prime minister, nicknamed the 'Iron Lady'."
+      },
+      {
+        "type": "Politics",
+        "hint": "The Indigenous Kalinago people have their own legally defined territory with an elected chief."
+      },
+      {
+        "type": "Fact",
+        "hint": "A flooded volcanic vent here forms one of the world's largest boiling lakes."
+      }
+    ]
+  },
+  {
+    "name": "Dominican Republic",
+    "aliases": [
+      "república dominicana",
+      "dominican republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "⚾🥁🌴🦎"
+      },
+      {
+        "type": "History",
+        "hint": "The 1492 settlement of La Isabela became one of the earliest permanent European settlements in the Americas."
+      },
+      {
+        "type": "Fact",
+        "hint": "It shares an island with another sovereign country and contains the Caribbean's highest mountain, Pico Duarte."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was the site of the first successful permanent European settlement in the Americas."
+      }
+    ]
+  },
+  {
+    "name": "Ecuador",
+    "aliases": [
+      "republic of ecuador",
+      "república del ecuador"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐢🌋🦜🍌"
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "🌎 — its name is literally the Spanish word for a major imaginary line around Earth."
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Valdivia culture produced some of the earliest known pottery in the Americas."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Galápagos Islands helped inspire Charles Darwin's ideas about evolution through natural selection."
+      }
+    ]
+  },
+  {
+    "name": "Egypt",
+    "aliases": [
+      "arab republic of egypt",
+      "misr",
+      "masr"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🔺🦂🪷"
+      },
+      {
+        "type": "History",
+        "hint": "The Rosetta Stone, discovered in 1799, allowed scholars to decipher ancient hieroglyphic writing."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Great Pyramid of Giza remained the tallest human-made structure in the world for nearly 4,000 years."
+      },
+      {
+        "type": "Politics",
+        "hint": "The Suez Canal, one of the world's most important shipping routes, was nationalized in 1956."
+      }
+    ]
+  },
+  {
+    "name": "El Salvador",
+    "aliases": [
+      "republic of el salvador",
+      "república de el salvador"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🫘🏄🫓"
+      },
+      {
+        "type": "History",
+        "hint": "The 1932 peasant uprising and its brutal suppression became a defining moment in the country's modern history."
+      },
+      {
+        "type": "Fact",
+        "hint": "It became the first country to adopt Bitcoin as legal tender in 2021, although its legal status later changed."
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "✝️ — its name translates to 'The Savior'."
+      }
+    ]
+  },
+  {
+    "name": "Equatorial Guinea",
+    "aliases": [
+      "republic of equatorial guinea",
+      "república de guinea ecuatorial"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦍🌴🌋🐢"
+      },
+      {
+        "type": "History",
+        "hint": "The island of Bioko was an important Portuguese trading and colonial outpost before being transferred to Spanish control."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the only sovereign African country whose official language includes Spanish."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its mainland territory and island capital are separated by the Gulf of Guinea."
+      }
+    ]
+  },
+  {
+    "name": "Eritrea",
+    "aliases": [
+      "state of eritrea",
+      "ertra"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪⛵☕🏜️"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient port of Adulis was a major trading center connecting the Aksumite Empire with the Mediterranean and Indian Ocean."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its capital contains an unusually well-preserved collection of Italian modernist architecture."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has had no national elections since gaining independence in 1993 and operates under a one-party political system."
+      }
+    ]
+  },
+  {
+    "name": "Estonia",
+    "aliases": [
+      "republic of estonia",
+      "eesti"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌲🧖‍♂️🎶🦌"
+      },
+      {
+        "type": "History",
+        "hint": "The 1989 Baltic Way saw approximately two million people form a human chain across three neighboring countries to demand independence."
+      },
+      {
+        "type": "Fact",
+        "hint": "It pioneered online voting in national elections and offers digital residency to international entrepreneurs."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its government has developed one of the world's most extensive digital public-service systems."
+      }
+    ]
+  },
+  {
+    "name": "Eswatini",
+    "aliases": [
+      "kingdom of eswatini",
+      "swaziland"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦏🥁💃🏔️"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Ngwane kingdom developed into a powerful regional monarchy during the 18th and 19th centuries."
+      },
+      {
+        "type": "Fact",
+        "hint": "The annual Umhlanga ceremony features thousands of young women participating in a traditional reed dance."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is one of the world's few remaining absolute monarchies."
+      }
+    ]
+  },
+  {
+    "name": "Ethiopia",
+    "aliases": [
+      "federal democratic republic of ethiopia",
+      "abyssinia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "☕🦁🌋🫘"
+      },
+      {
+        "type": "History",
+        "hint": "The Aksumite Empire was a major ancient trading power that minted its own coins and adopted Christianity in the fourth century."
+      },
+      {
+        "type": "Fact",
+        "hint": "The country uses a calendar with 13 months and is several years behind the Gregorian calendar."
+      },
+      {
+        "type": "Politics",
+        "hint": "It successfully resisted permanent European colonization, apart from a period of Italian occupation between 1936 and 1941."
+      }
+    ]
+  },
+  {
+    "name": "Fiji",
+    "aliases": [
+      "republic of fiji",
+      "matanitu ko viti"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏝️🥥🦈🌺"
+      },
+      {
+        "type": "History",
+        "hint": "The Lapita people settled these islands thousands of years ago, leaving distinctive pottery and archaeological evidence."
+      },
+      {
+        "type": "Fact",
+        "hint": "The country consists of more than 300 islands, although only around a third are inhabited."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became a republic following a military coup in 1987, ending its constitutional monarchy."
+      }
+    ]
+  },
+  {
+    "name": "Finland",
+    "aliases": [
+      "republic of finland",
+      "suomi"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦌🧖‍♀️❄️🫐"
+      },
+      {
+        "type": "History",
+        "hint": "The Winter War of 1939–1940 saw a much smaller army resist a massive invasion from its eastern neighbor."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has one of the highest numbers of lakes per capita, with approximately 188,000 lakes."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was the first country in Europe to grant women full parliamentary voting rights, in 1906."
+      }
+    ]
+  },
+  {
+    "name": "France",
+    "aliases": [
+      "french republic",
+      "république française"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥐🗼🎨🧀"
+      },
+      {
+        "type": "History",
+        "hint": "The 1789 storming of the Bastille became a defining symbol of the revolution that transformed European politics."
+      },
+      {
+        "type": "Fact",
+        "hint": "It possesses territories in every inhabited continent except Asia, giving it one of the world's largest exclusive economic zones."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its political system is a semi-presidential republic combining an elected president with a prime minister."
+      }
+    ]
+  },
+  {
+    "name": "Gabon",
+    "aliases": [
+      "gabonese republic",
+      "république gabonaise"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦍🌳🐘🦜"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Loango controlled important coastal trade networks across parts of Central Africa."
+      },
+      {
+        "type": "Fact",
+        "hint": "More than 80 percent of its territory is covered by forests, making it a major conservation area."
+      },
+      {
+        "type": "Politics",
+        "hint": "A military coup in 2023 ended more than five decades of rule by the same political family."
+      }
+    ]
+  },
+  {
+    "name": "Gambia",
+    "aliases": [
+      "the gambia",
+      "republic of the gambia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐊🌴🥁🐦"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient trading settlement of Kunta Kinteh Island became a major departure point during the transatlantic slave trade."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is almost entirely surrounded by another country, except for its Atlantic coastline."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was once governed by a ruler who attempted to rename it the Islamic Republic in 2015."
+      }
+    ]
+  },
+  {
+    "name": "Georgia",
+    "aliases": [
+      "georgia country",
+      "sakartvelo",
+      "საქართველო"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍷⛰️🧀🥟"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Colchis was associated with the Greek myth of Jason and the Golden Fleece."
+      },
+      {
+        "type": "Fact",
+        "hint": "Archaeological discoveries of ancient wine-making vessels suggest that wine production here dates back around 8,000 years."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its alphabet is unique and has three historical writing systems, all recognized by UNESCO."
+      }
+    ]
+  },
+  {
+    "name": "Germany",
+    "aliases": [
+      "federal republic of germany",
+      "deutschland"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥨🚗🍺🎄"
+      },
+      {
+        "type": "History",
+        "hint": "The fall of the Berlin Wall in 1989 became one of the most recognizable moments marking the end of the Cold War."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Autobahn network includes sections without a general speed limit."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its federal parliament elects the head of government, while the president primarily performs ceremonial duties."
+      }
+    ]
+  },
+  {
+    "name": "Ghana",
+    "aliases": [
+      "republic of ghana"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥁🍫🦁🌴"
+      },
+      {
+        "type": "History",
+        "hint": "The Ashanti Empire developed a sophisticated centralized state and became famous for its elaborate golden royal regalia."
+      },
+      {
+        "type": "Fact",
+        "hint": "It was the first country in sub-Saharan Africa to gain independence from colonial rule in the postwar era, in 1957."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its presidential elections have repeatedly produced peaceful transfers of power between rival political parties."
+      }
+    ]
+  },
+  {
+    "name": "Greece",
+    "aliases": [
+      "hellenic republic",
+      "hellas",
+      "ellada"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏛️🫒🐬🥙"
+      },
+      {
+        "type": "History",
+        "hint": "The Battle of Marathon in 490 BCE became famous for the victory of a smaller army against a much larger invading force."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has thousands of islands and islets, but only a fraction are permanently inhabited."
+      },
+      {
+        "type": "Politics",
+        "hint": "The world's first recorded democracy developed in its ancient city-state of Athens."
+      }
+    ]
+  },
+  {
+    "name": "Grenada",
+    "aliases": [
+      "island of spice",
+      "state of grenada"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌰🍫🏝️🥥"
+      },
+      {
+        "type": "History",
+        "hint": "The 1983 military intervention followed a political crisis and the assassination of the country's revolutionary leader."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is one of the world's major producers of nutmeg and is sometimes nicknamed the Spice Isle."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a Commonwealth realm that gained independence from Britain in 1974."
+      }
+    ]
+  },
+  {
+    "name": "Guatemala",
+    "aliases": [
+      "republic of guatemala"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🦜🫘🧶"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Maya city of Tikal became one of the most powerful political and ceremonial centers of the Classic Maya world."
+      },
+      {
+        "type": "Fact",
+        "hint": "The national bird is the resplendent quetzal, which also appears on the country's currency."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its constitution recognizes several Indigenous languages alongside Spanish."
+      }
+    ]
+  },
+  {
+    "name": "Guinea",
+    "aliases": [
+      "republic of guinea",
+      "guinea conakry"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🌴🥭🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The Mali Empire once controlled parts of its territory and influenced regional trade routes across West Africa."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains a major portion of the world's bauxite reserves, a key ingredient in aluminium production."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1958 after rejecting continued membership in a proposed French-led political community."
+      }
+    ]
+  },
+  {
+    "name": "Guinea-Bissau",
+    "aliases": [
+      "republic of guinea-bissau",
+      "guiné-bissau"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥜🌴🦛🎶"
+      },
+      {
+        "type": "History",
+        "hint": "The African Party for the Independence of Guinea and Cape Verde led a prolonged liberation struggle before independence in 1973."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Bijagós Archipelago contains dozens of islands and is known for its unusual saltwater hippopotamus population."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has experienced repeated coups and military interference in civilian government since independence."
+      }
+    ]
+  },
+  {
+    "name": "Guyana",
+    "aliases": [
+      "co-operative republic of guyana",
+      "british guiana"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌳🦜💧🐆"
+      },
+      {
+        "type": "History",
+        "hint": "The Dutch established early colonial settlements along its rivers before British control was consolidated in the 19th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "Kaieteur Falls is one of the world's most powerful single-drop waterfalls by water volume."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is the only sovereign country in South America where English is the official language."
+      }
+    ]
+  },
+  {
+    "name": "Haiti",
+    "aliases": [
+      "republic of haiti",
+      "ayiti"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥁🌴🏰🦜"
+      },
+      {
+        "type": "History",
+        "hint": "The Haitian Revolution, beginning in 1791, resulted in the first independent state founded by formerly enslaved people."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Citadelle Laferrière is one of the largest fortresses in the Americas and a UNESCO World Heritage Site."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became the first independent Black-led republic in the modern world in 1804."
+      }
+    ]
+  },
+  {
+    "name": "Honduras",
+    "aliases": [
+      "republic of honduras"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦜🌴🐒🌮"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Maya city of Copán was a major center of astronomy, sculpture, and royal inscriptions."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Río Plátano Biosphere Reserve protects one of the largest remaining tropical rainforest areas in Central America."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was part of the Federal Republic of Central America before becoming fully independent in 1838."
+      }
+    ]
+  },
+  {
+    "name": "Hungary",
+    "aliases": [
+      "republic of hungary",
+      "magyarország"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "♨️🎻🥘🏰"
+      },
+      {
+        "type": "History",
+        "hint": "The 1956 uprising against Soviet control became one of the most significant anti-communist revolts of the Cold War."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its parliament building is among the largest legislative buildings in the world and stands beside a major European river."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its language belongs to the Uralic family, making it linguistically distinct from most neighboring countries."
+      }
+    ]
+  },
+  {
+    "name": "Iceland",
+    "aliases": [
+      "republic of iceland",
+      "ísland"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🐑🧊🐋"
+      },
+      {
+        "type": "History",
+        "hint": "The Althing, established around 930 CE, is often described as one of the world's oldest surviving parliamentary institutions."
+      },
+      {
+        "type": "Fact",
+        "hint": "It generates almost all its electricity from renewable sources, primarily geothermal and hydropower."
+      },
+      {
+        "type": "Politics",
+        "hint": "It elected the world's first democratically chosen female president in 1980."
+      }
+    ]
+  },
+  {
+    "name": "India",
+    "aliases": [
+      "republic of india",
+      "bharat",
+      "bhārat"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐘🪷🍛🕌"
+      },
+      {
+        "type": "History",
+        "hint": "The Indus Valley Civilization developed sophisticated drainage systems and carefully planned cities thousands of years ago."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Kumbh Mela is one of the largest religious gatherings on Earth, attracting enormous crowds at periodic intervals."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is the world's largest democracy by population and has a parliamentary system with a bicameral legislature."
+      }
+    ]
+  },
+  {
+    "name": "Indonesia",
+    "aliases": [
+      "republic of indonesia",
+      "nusantara"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦧🌋🍚🦎"
+      },
+      {
+        "type": "History",
+        "hint": "The Srivijaya maritime empire dominated important trading routes through the Strait of Malacca for centuries."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains the world's largest volcanic island archipelago and is home to the enormous Komodo dragon."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is the world's largest archipelagic state, consisting of more than 17,000 islands."
+      }
+    ]
+  },
+  {
+    "name": "Iran",
+    "aliases": [
+      "islamic republic of iran",
+      "persia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🕌🐆🍵🧶"
+      },
+      {
+        "type": "History",
+        "hint": "The Achaemenid Empire, founded by Cyrus the Great, became one of the largest empires of the ancient world."
+      },
+      {
+        "type": "Fact",
+        "hint": "The ancient qanat irrigation system transported underground water across dry landscapes using carefully engineered tunnels."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its political system combines an elected presidency and parliament with powerful unelected religious institutions."
+      }
+    ]
+  },
+  {
+    "name": "Iraq",
+    "aliases": [
+      "republic of iraq",
+      "al-iraq"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌴🐪🕌📜"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Uruk was one of the earliest major urban centers and is associated with the development of writing."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Code of Hammurabi is among the best-preserved examples of an ancient written legal code."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its modern federal system recognizes an autonomous region in the north with its own regional government."
+      }
+    ]
+  },
+  {
+    "name": "Ireland",
+    "aliases": [
+      "republic of ireland",
+      "éire"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "☘️🐑🎻🍺"
+      },
+      {
+        "type": "History",
+        "hint": "The 1916 Easter Rising became a pivotal event in the struggle for independence from British rule."
+      },
+      {
+        "type": "Fact",
+        "hint": "Halloween traditions developed partly from the ancient Celtic festival of Samhain."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has a directly elected president who performs mainly ceremonial duties, while executive power rests with the government."
+      }
+    ]
+  },
+  {
+    "name": "Israel",
+    "aliases": [
+      "state of israel",
+      "medinat yisrael"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🕎🌊🫒🏜️"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient fortress of Masada became a symbol of resistance following its dramatic siege by Roman forces."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Dead Sea shoreline contains Earth's lowest exposed land elevation."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has a parliamentary system in which the president is largely ceremonial and the prime minister leads the government."
+      }
+    ]
+  },
+  {
+    "name": "Italy",
+    "aliases": [
+      "italian republic",
+      "repubblica italiana"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍕🍝🏛️🎭"
+      },
+      {
+        "type": "History",
+        "hint": "The Renaissance began in its city-states, transforming European art, science, architecture, and literature."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains two independent sovereign states entirely enclosed within its territory."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its constitution abolished the monarchy following a nationwide referendum in 1946."
+      }
+    ]
+  },
+  {
+    "name": "Jamaica",
+    "aliases": [
+      "island of jamaica"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🎵🏃‍♂️🥭🏝️"
+      },
+      {
+        "type": "History",
+        "hint": "The Maroon communities formed by formerly enslaved Africans successfully resisted colonial forces and secured treaty agreements in the 18th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the birthplace of reggae music, which became internationally influential through artists such as Bob Marley."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a Commonwealth realm with a parliamentary system and a constitutional monarch."
+      }
+    ]
+  },
+  {
+    "name": "Japan",
+    "aliases": [
+      "nippon",
+      "nihon",
+      "state of japan"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍣🌸🗻🎎"
+      },
+      {
+        "type": "History",
+        "hint": "The Meiji Restoration of 1868 ended centuries of shogunate rule and launched rapid modernization."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has more than 100 active volcanoes and is one of the world's most seismically active regions."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its monarch is constitutionally defined as a symbol of the state, with no governing political powers."
+      }
+    ]
+  },
+  {
+    "name": "Jordan",
+    "aliases": [
+      "hashemite kingdom of jordan",
+      "al-urdunn"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏜️🐪🏛️🧆"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Nabataean city of Petra became a major commercial center, famous for monumental buildings carved directly into rock."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Dead Sea, shared with neighboring territories, is among the saltiest bodies of water on Earth."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its monarchy traces its ruling dynasty to the Hashemite family, which claims descent from the Prophet Muhammad."
+      }
+    ]
+  },
+  {
+    "name": "Kazakhstan",
+    "aliases": [
+      "republic of kazakhstan",
+      "qazaqstan"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐎🦅🏔️🥛"
+      },
+      {
+        "type": "History",
+        "hint": "The Golden Man, discovered in an ancient burial mound, became a major national archaeological symbol."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the world's largest landlocked country and contains the Baikonur Cosmodrome, a historic space-launch facility."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its territory stretches across both Europe and Asia, making it a transcontinental state."
+      }
+    ]
+  },
+  {
+    "name": "Kenya",
+    "aliases": [
+      "republic of kenya"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🦒🏃‍♂️🌍"
+      },
+      {
+        "type": "History",
+        "hint": "The Mau Mau uprising in the 1950s played a major role in the struggle against British colonial rule."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its long-distance runners have achieved extraordinary success in international athletics, particularly in marathon events."
+      },
+      {
+        "type": "Politics",
+        "hint": "It introduced a devolved system of government with 47 counties under its 2010 constitution."
+      }
+    ]
+  },
+  {
+    "name": "Kiribati",
+    "aliases": [
+      "republic of kiribati",
+      "kiritimati"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐟🌴🛶🐚"
+      },
+      {
+        "type": "History",
+        "hint": "The islands were heavily contested during the Second World War, particularly during the Battle of Tarawa in 1943."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the only country whose territory stretches across all four hemispheres."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was among the first countries to experience the effects of the International Date Line being adjusted in 1995."
+      }
+    ]
+  },
+  {
+    "name": "Kuwait",
+    "aliases": [
+      "state of kuwait",
+      "dawlat al-kuwait"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🛢️🕌🐪🦪"
+      },
+      {
+        "type": "History",
+        "hint": "Its traditional maritime economy depended heavily on pearl diving and wooden trading vessels before the discovery of oil."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Kuwait Towers are an internationally recognized architectural landmark featuring enormous spherical water tanks."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has one of the oldest elected parliamentary institutions among the Gulf monarchies."
+      }
+    ]
+  },
+  {
+    "name": "Kyrgyzstan",
+    "aliases": [
+      "kyrgyz republic",
+      "kyrgyz respublikasy"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐎🏔️🦅🥛"
+      },
+      {
+        "type": "History",
+        "hint": "The Epic of Manas, an enormous oral poem about a legendary warrior, has been passed down through generations."
+      },
+      {
+        "type": "Fact",
+        "hint": "Lake Issyk-Kul is one of the world's largest high-altitude lakes and rarely freezes despite its mountain setting."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became the first Central Asian state to experience a peaceful transfer of power through an election in 2010."
+      }
+    ]
+  },
+  {
+    "name": "Laos",
+    "aliases": [
+      "lao people's democratic republic",
+      "lao pdr",
+      "sathalanalat paxathipatai paxaxon lao"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐘🌾🛶🛕"
+      },
+      {
+        "type": "History",
+        "hint": "The Kingdom of Lan Xang, meaning Land of a Million Elephants, was a powerful medieval state."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Plain of Jars contains thousands of enormous ancient stone vessels whose original purpose remains debated."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a landlocked state governed by a single-party socialist political system."
+      }
+    ]
+  },
+  {
+    "name": "Latvia",
+    "aliases": [
+      "republic of latvia",
+      "latvija"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌲🧀🎶🦌"
+      },
+      {
+        "type": "History",
+        "hint": "The 1905 Revolution sparked major protests and unrest across the Baltic region."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its traditional midsummer festival, Jāņi, involves bonfires, flower wreaths, singing, and staying awake through the shortest night."
+      },
+      {
+        "type": "Politics",
+        "hint": "It restored its independence in 1991 after decades of incorporation into the Soviet Union."
+      }
+    ]
+  },
+  {
+    "name": "Lebanon",
+    "aliases": [
+      "lebanese republic",
+      "al-jumhuriyah al-lubnaniyah"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌲🧆🍋🏛️"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Phoenician city of Byblos was a major center of maritime trade and one of the world's oldest continuously inhabited settlements."
+      },
+      {
+        "type": "Fact",
+        "hint": "The famous cedar forests were so historically significant that the tree appears on the national flag."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its political system allocates major government offices among religious communities according to an established power-sharing arrangement."
+      }
+    ]
+  },
+  {
+    "name": "Lesotho",
+    "aliases": [
+      "kingdom of lesotho",
+      "lesotho"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐎🏔️🧣🌾"
+      },
+      {
+        "type": "History",
+        "hint": "King Moshoeshoe I united various communities during the 19th century, establishing a kingdom that resisted regional threats."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is entirely surrounded by another country and is the only independent state located completely above 1,000 metres in elevation."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its monarch is a constitutional figurehead, while executive power is exercised by an elected government."
+      }
+    ]
+  },
+  {
+    "name": "Liberia",
+    "aliases": [
+      "republic of liberia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌴🥁🦁🏖️"
+      },
+      {
+        "type": "History",
+        "hint": "It was founded in the 19th century by formerly enslaved African Americans and declared independence in 1847."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its flag closely resembles the flag of the United States, reflecting its historical connections."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was the first independent republic in Africa and one of the continent's oldest modern states."
+      }
+    ]
+  },
+  {
+    "name": "Libya",
+    "aliases": [
+      "state of libya",
+      "libyan state"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏜️🐪🏛️🌴"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Greek city of Cyrene became a major intellectual center and was home to the philosopher Aristippus."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Sahara Desert covers most of its territory, while its population is concentrated along the Mediterranean coast."
+      },
+      {
+        "type": "Politics",
+        "hint": "Since the 2011 overthrow of its longtime ruler, rival political authorities have competed for national legitimacy."
+      }
+    ]
+  },
+  {
+    "name": "Liechtenstein",
+    "aliases": [
+      "principality of liechtenstein"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏔️🎿🧀🏰"
+      },
+      {
+        "type": "History",
+        "hint": "The principality was created in 1719 when the Holy Roman Emperor elevated two purchased territories into a sovereign principality."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is one of the world's smallest countries and has no airport."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a constitutional monarchy in which the prince retains unusually extensive political powers compared with many European monarchs."
+      }
+    ]
+  },
+  {
+    "name": "Lithuania",
+    "aliases": [
+      "republic of lithuania",
+      "lietuva"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏰🌲🥔🎶"
+      },
+      {
+        "type": "History",
+        "hint": "The Grand Duchy of Lithuania became one of the largest states in Europe during the medieval period."
+      },
+      {
+        "type": "Fact",
+        "hint": "Basketball is so popular that the sport is often described as a national obsession."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was the first Soviet republic to declare the restoration of its independence in 1990."
+      }
+    ]
+  },
+  {
+    "name": "Luxembourg",
+    "aliases": [
+      "grand duchy of luxembourg",
+      "letzebuerg"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏰🍷🚲🌳"
+      },
+      {
+        "type": "History",
+        "hint": "Its medieval fortress was considered one of Europe's most important defensive strongholds and earned the nickname Gibraltar of the North."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the world's only remaining sovereign grand duchy."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is one of the founding members of the European Union and hosts several major EU institutions."
+      }
+    ]
+  },
+  {
+    "name": "Madagascar",
+    "aliases": [
+      "republic of madagascar",
+      "malagasy republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦎🌳🦩🌺"
+      },
+      {
+        "type": "History",
+        "hint": "The Merina Kingdom unified much of the island during the 19th century before French colonization."
+      },
+      {
+        "type": "Fact",
+        "hint": "Around 90 percent of its wildlife species are endemic, including its famous lemurs."
+      },
+      {
+        "type": "Emoji (Name)",
+        "hint": "😡⛽🚗 — a playful sound-based rebus for its long name."
+      }
+    ]
+  },
+  {
+    "name": "Malawi",
+    "aliases": [
+      "republic of malawi",
+      "nyasaland"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐟🌊🌽🦅"
+      },
+      {
+        "type": "History",
+        "hint": "The Maravi Empire was a powerful precolonial kingdom whose influence extended across parts of southeastern Africa."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its enormous freshwater lake contains more fish species than almost any other lake on Earth."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1964 and later transitioned from one-party rule to multiparty democracy in 1994."
+      }
+    ]
+  },
+  {
+    "name": "Malaysia",
+    "aliases": [
+      "federation of malaysia",
+      "persekutuan malaysia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐅🌴🍜🕌"
+      },
+      {
+        "type": "History",
+        "hint": "The Malacca Sultanate became one of the most important maritime trading empires in Southeast Asia during the 15th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Petronas Towers were once the tallest buildings in the world and remain an iconic architectural landmark."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its monarchy is unusual because the federal king is selected every five years from among nine hereditary rulers."
+      }
+    ]
+  },
+  {
+    "name": "Maldives",
+    "aliases": [
+      "republic of maldives",
+      "dhivehi raajje"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐠🏝️🦈🥥"
+      },
+      {
+        "type": "History",
+        "hint": "The islands were historically influenced by Buddhist kingdoms before the adoption of Islam in the 12th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the world's lowest-lying country by average ground elevation."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its government has repeatedly raised concerns about sea-level rise threatening the long-term survival of its inhabited islands."
+      }
+    ]
+  },
+  {
+    "name": "Mali",
+    "aliases": [
+      "republic of mali"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥁🐪🕌🌞"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Mali Empire became famous under Mansa Musa, whose pilgrimage to Mecca demonstrated extraordinary royal wealth."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Great Mosque of Djenné is one of the world's most famous examples of monumental earthen architecture."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has experienced multiple military coups since 2012 and is currently governed by a transitional military authority."
+      }
+    ]
+  },
+  {
+    "name": "Malta",
+    "aliases": [
+      "republic of malta",
+      "repubblika ta' malta"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏰🐟☀️⛵"
+      },
+      {
+        "type": "History",
+        "hint": "The prehistoric Ġgantija temples are older than both Stonehenge and the Egyptian pyramids."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains some of the world's oldest free-standing stone structures."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became a republic in 1974 after gaining independence from British rule in 1964."
+      }
+    ]
+  },
+  {
+    "name": "Marshall Islands",
+    "aliases": [
+      "republic of the marshall islands",
+      "marshallese islands"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌊🐠⛵🥥"
+      },
+      {
+        "type": "History",
+        "hint": "The Bikini Atoll became the site of numerous nuclear weapons tests conducted by the United States during the Cold War."
+      },
+      {
+        "type": "Fact",
+        "hint": "Traditional navigators used elaborate stick charts to understand ocean swells and navigate between islands."
+      },
+      {
+        "type": "Politics",
+        "hint": "It maintains a Compact of Free Association with the United States, which provides economic and defense arrangements."
+      }
+    ]
+  },
+  {
+    "name": "Mauritania",
+    "aliases": [
+      "islamic republic of mauritania"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🏜️🕌🌴"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Ghana Empire controlled major trans-Saharan trade routes and influenced the region's medieval political development."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Richat Structure, sometimes called the Eye of the Sahara, is a gigantic circular geological formation visible from space."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was one of the last countries in the world to formally abolish slavery, doing so in 1981."
+      }
+    ]
+  },
+  {
+    "name": "Mauritius",
+    "aliases": [
+      "republic of mauritius",
+      "ile maurice"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦤🌺🏝️🍍"
+      },
+      {
+        "type": "History",
+        "hint": "The island was once home to the dodo, a flightless bird that became extinct following human arrival."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its coral reefs and lagoons are famous for creating the appearance of an underwater waterfall when viewed from above."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1968 and transitioned from a constitutional monarchy to a republic in 1992."
+      }
+    ]
+  },
+  {
+    "name": "Mexico",
+    "aliases": [
+      "united mexican states",
+      "estados unidos mexicanos"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌮🌵🦋🎺"
+      },
+      {
+        "type": "History",
+        "hint": "The Aztec capital of Tenochtitlan was built on an island in a lake and featured sophisticated canals and causeways."
+      },
+      {
+        "type": "Fact",
+        "hint": "The ancient city of Teotihuacan contains the enormous Pyramid of the Sun, one of the largest pyramids in the Americas."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was the birthplace of the Mexican Revolution, which began in 1910 and transformed its political institutions."
+      }
+    ]
+  },
+  {
+    "name": "Micronesia",
+    "aliases": [
+      "federated states of micronesia",
+      "fsm"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌊🐠⛵🥥"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Nan Madol was constructed using enormous basalt columns on artificial islands."
+      },
+      {
+        "type": "Fact",
+        "hint": "It consists of more than 600 islands spread across a vast area of the western Pacific Ocean."
+      },
+      {
+        "type": "Politics",
+        "hint": "It maintains a Compact of Free Association with the United States, which provides defense and financial assistance."
+      }
+    ]
+  },
+  {
+    "name": "Moldova",
+    "aliases": [
+      "republic of moldova",
+      "moldova republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍇🍷🌻🏰"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Principality of Moldavia was an important regional power under rulers such as Stephen the Great."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains one of the world's largest wine cellars, with underground galleries extending for more than 100 kilometres."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has a breakaway region called Transnistria that operates separately from the internationally recognized government."
+      }
+    ]
+  },
+  {
+    "name": "Monaco",
+    "aliases": [
+      "principality of monaco"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏎️🎰🛥️🌴"
+      },
+      {
+        "type": "History",
+        "hint": "The Grimaldi family seized control of its famous fortress in 1297, beginning a dynasty that continues to rule today."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the world's second-smallest sovereign state by area."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a hereditary constitutional monarchy with one of the world's highest population densities."
+      }
+    ]
+  },
+  {
+    "name": "Mongolia",
+    "aliases": [
+      "mongolian state",
+      "mongol uls"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐎🦅🏕️🥛"
+      },
+      {
+        "type": "History",
+        "hint": "Genghis Khan united numerous nomadic tribes in 1206 and founded an empire that became the largest contiguous land empire in history."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has the world's lowest population density among sovereign countries."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its parliament is unicameral, and the country transitioned from communist rule to multiparty democracy in 1990."
+      }
+    ]
+  },
+  {
+    "name": "Montenegro",
+    "aliases": [
+      "crna gora",
+      "republic of montenegro"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏔️⛵🧀🦅"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Principality of Zeta was an important predecessor of the modern state."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Bay of Kotor is often described as one of the most beautiful natural harbors in the Mediterranean."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 2006 following a referendum that ended its union with Serbia."
+      }
+    ]
+  },
+  {
+    "name": "Morocco",
+    "aliases": [
+      "kingdom of morocco",
+      "al-mamlakah al-maghribiyah"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🕌🫖🥘"
+      },
+      {
+        "type": "History",
+        "hint": "The Almoravid and Almohad dynasties built powerful empires that controlled large parts of North Africa and the Iberian Peninsula."
+      },
+      {
+        "type": "Fact",
+        "hint": "The University of al-Qarawiyyin, founded in 859 CE, is widely recognized as one of the world's oldest continuously operating educational institutions."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its monarch holds the title Commander of the Faithful and has significant religious and political authority."
+      }
+    ]
+  },
+  {
+    "name": "Mozambique",
+    "aliases": [
+      "republic of mozambique",
+      "república de moçambique"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦐🌴🦩🥥"
+      },
+      {
+        "type": "History",
+        "hint": "The Island of Mozambique became an important Portuguese trading post on routes connecting Europe, Africa, and Asia."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its coastline stretches for more than 2,400 kilometres along the Indian Ocean."
+      },
+      {
+        "type": "Politics",
+        "hint": "It gained independence in 1975, followed by a prolonged civil war that ended in 1992."
+      }
+    ]
+  },
+  {
+    "name": "Myanmar",
+    "aliases": [
+      "republic of the union of myanmar",
+      "burma",
+      "union of myanmar"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🛕🐘🌾🍜"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Bagan became a major center of Buddhist temple construction, leaving thousands of surviving monuments."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains the world's largest book, carved into hundreds of marble slabs at the Kuthodaw Pagoda."
+      },
+      {
+        "type": "Politics",
+        "hint": "A military coup in 2021 removed the elected civilian government and triggered widespread conflict."
+      }
+    ]
+  },
+  {
+    "name": "Namibia",
+    "aliases": [
+      "republic of namibia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦒🏜️🦭🌵"
+      },
+      {
+        "type": "History",
+        "hint": "The Herero and Nama genocide took place under German colonial rule in the early 20th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Namib Desert is often described as the world's oldest desert, with some areas containing spectacular towering sand dunes."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1990 and adopted a constitution widely praised for its environmental protections."
+      }
+    ]
+  },
+  {
+    "name": "Nauru",
+    "aliases": [
+      "republic of nauru",
+      "pleasant island"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐟🌴🪸🥥"
+      },
+      {
+        "type": "History",
+        "hint": "It was occupied by several foreign powers during the Second World War, including Japanese forces."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the world's smallest island country and the third-smallest sovereign state by area."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has no official capital city, and its parliament meets in the district of Yaren."
+      }
+    ]
+  },
+  {
+    "name": "Nepal",
+    "aliases": [
+      "federal democratic republic of nepal"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏔️🦏🥟🛕"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Lumbini is traditionally identified as the birthplace of Siddhartha Gautama, the founder of Buddhism."
+      },
+      {
+        "type": "Fact",
+        "hint": "Mount Everest, Earth's highest mountain above sea level, lies along its northern border."
+      },
+      {
+        "type": "Politics",
+        "hint": "It abolished its centuries-old monarchy in 2008 and became a federal democratic republic."
+      }
+    ]
+  },
+  {
+    "name": "Netherlands",
+    "aliases": [
+      "the netherlands",
+      "kingdom of the netherlands",
+      "holland",
+      "nederland"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌷🚲🧀🌊"
+      },
+      {
+        "type": "History",
+        "hint": "The Dutch Golden Age produced influential artists, maritime explorers, and a powerful global trading network during the 17th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "A significant portion of its territory lies below sea level and is protected by an elaborate system of dikes and barriers."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a constitutional monarchy with a parliamentary system and a bicameral legislature."
+      }
+    ]
+  },
+  {
+    "name": "New Zealand",
+    "aliases": [
+      "aotearoa",
+      "nz",
+      "dominion of new zealand"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥝🐑🌋🏉"
+      },
+      {
+        "type": "History",
+        "hint": "The Treaty of Waitangi, signed in 1840, remains a foundational document in relations between Indigenous communities and the Crown."
+      },
+      {
+        "type": "Fact",
+        "hint": "It was the first self-governing country to grant women the right to vote in national elections, in 1893."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its parliament is unicameral and operates under a mixed-member proportional electoral system."
+      }
+    ]
+  },
+  {
+    "name": "Nicaragua",
+    "aliases": [
+      "republic of nicaragua"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🦜🐢🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The Sandinista Revolution of 1979 overthrew the Somoza dynasty after decades of authoritarian rule."
+      },
+      {
+        "type": "Fact",
+        "hint": "Lake Nicaragua contains freshwater bull sharks, a rare phenomenon for a large inland lake."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was part of the United Provinces of Central America before becoming fully independent in 1838."
+      }
+    ]
+  },
+  {
+    "name": "Niger",
+    "aliases": [
+      "republic of the niger",
+      "république du niger"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🏜️🦒🌴"
+      },
+      {
+        "type": "History",
+        "hint": "The Songhai Empire controlled important trade routes across the Niger River region during the 15th and 16th centuries."
+      },
+      {
+        "type": "Fact",
+        "hint": "The country contains the spectacular Termit and Tin Toumma desert ecosystem, an important habitat for endangered wildlife."
+      },
+      {
+        "type": "Politics",
+        "hint": "A military coup in 2023 removed the elected president and established a military-led transitional government."
+      }
+    ]
+  },
+  {
+    "name": "Nigeria",
+    "aliases": [
+      "federal republic of nigeria"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🥁🌴🎬"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Nok culture produced remarkable terracotta sculptures more than 2,000 years ago."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its film industry, popularly known as Nollywood, is one of the world's largest by production volume."
+      },
+      {
+        "type": "Politics",
+        "hint": "It operates a federal presidential system with 36 states and a separate federal capital territory."
+      }
+    ]
+  },
+  {
+    "name": "North Korea",
+    "aliases": [
+      "democratic people's republic of korea",
+      "dprk",
+      "choson"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏔️🥁🎭🍜"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient kingdom of Goguryeo controlled large parts of the Korean Peninsula and northeastern Asia for centuries."
+      },
+      {
+        "type": "Fact",
+        "hint": "The country operates one of the world's most isolated internet environments, with only a tiny portion of the population having access to the global internet."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is governed by a hereditary ruling family within a highly centralized one-party state."
+      }
+    ]
+  },
+  {
+    "name": "North Macedonia",
+    "aliases": [
+      "republic of north macedonia",
+      "macedonia",
+      "severna makedonija"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏛️🌄🧀🍇"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient kingdom of Paeonia existed in parts of the region before being absorbed by the expanding Macedonian kingdom."
+      },
+      {
+        "type": "Fact",
+        "hint": "Lake Ohrid is one of Europe's oldest and deepest lakes, containing numerous endemic species."
+      },
+      {
+        "type": "Politics",
+        "hint": "It changed its official name in 2019 following a long diplomatic dispute with its southern neighbor."
+      }
+    ]
+  },
+  {
+    "name": "Norway",
+    "aliases": [
+      "kingdom of norway",
+      "norge",
+      "noreg"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦌⛷️🛶🌌"
+      },
+      {
+        "type": "History",
+        "hint": "Viking explorers from this region established settlements in Iceland, Greenland, and even North America centuries before Columbus."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has one of the world's longest coastlines when its numerous fjords and islands are included."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a constitutional monarchy and is not a member of the European Union despite participating in the European Economic Area."
+      }
+    ]
+  },
+  {
+    "name": "Oman",
+    "aliases": [
+      "sultanate of oman",
+      "saltanat oman"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🕌🌴🛥️"
+      },
+      {
+        "type": "History",
+        "hint": "Its maritime empire once controlled important coastal trading settlements in East Africa, including Zanzibar."
+      },
+      {
+        "type": "Fact",
+        "hint": "The frankincense-producing region of Dhofar was historically central to one of the world's most valuable ancient trade networks."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is an absolute monarchy ruled by a sultan, with a consultative council that has limited legislative powers."
+      }
+    ]
+  },
+  {
+    "name": "Pakistan",
+    "aliases": [
+      "islamic republic of pakistan"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏔️🧕🥭🏏"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Mohenjo-daro was a major urban center of the Indus Valley Civilization."
+      },
+      {
+        "type": "Fact",
+        "hint": "K2, the world's second-highest mountain, lies within its territory."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was created in 1947 during the partition of British India and operates as a federal parliamentary republic."
+      }
+    ]
+  },
+  {
+    "name": "Palau",
+    "aliases": [
+      "republic of palau",
+      "belau"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🪼🏝️🐠🥥"
+      },
+      {
+        "type": "History",
+        "hint": "Ancient stone monoliths at Badrulchau provide evidence of early settlement and sophisticated traditional societies."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its Jellyfish Lake is famous for large populations of jellyfish that have evolved with reduced stinging capabilities."
+      },
+      {
+        "type": "Politics",
+        "hint": "It maintains a Compact of Free Association with the United States, which provides defense and economic support."
+      }
+    ]
+  },
+  {
+    "name": "Panama",
+    "aliases": [
+      "republic of panama"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🚢🌴🐒🦜"
+      },
+      {
+        "type": "History",
+        "hint": "The California Gold Rush increased the importance of a transcontinental railway completed across the isthmus in 1855."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its famous canal connects the Atlantic and Pacific Oceans and dramatically shortened international shipping routes."
+      },
+      {
+        "type": "Politics",
+        "hint": "It abolished its standing army in 1990 and maintains civilian security forces instead."
+      }
+    ]
+  },
+  {
+    "name": "Papua New Guinea",
+    "aliases": [
+      "independent state of papua new guinea",
+      "png"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦜🌺🌋🛶"
+      },
+      {
+        "type": "History",
+        "hint": "The Kuk Swamp archaeological site contains evidence of ancient agriculture dating back around 10,000 years."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has more than 800 living languages, making it one of the world's most linguistically diverse countries."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1975 while retaining a constitutional monarchy within the Commonwealth."
+      }
+    ]
+  },
+  {
+    "name": "Paraguay",
+    "aliases": [
+      "republic of paraguay",
+      "república del paraguay"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🧉🦜🌳⚽"
+      },
+      {
+        "type": "History",
+        "hint": "The Jesuit missions established remarkable settlements in the region during the 17th and 18th centuries."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Itaipu Dam, shared with a neighboring country, was once the world's largest hydroelectric power station by annual generation."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its constitution recognizes an Indigenous language alongside Spanish as an official national language."
+      }
+    ]
+  },
+  {
+    "name": "Peru",
+    "aliases": [
+      "republic of peru",
+      "república del perú"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦙🏔️🥔🦅"
+      },
+      {
+        "type": "History",
+        "hint": "The Inca Empire built an extensive network of roads connecting mountain settlements, administrative centers, and distant provinces."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is home to the Nazca Lines, enormous geoglyphs best appreciated from the air."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its modern constitution establishes a unicameral Congress, although a return to a bicameral system has been legislated."
+      }
+    ]
+  },
+  {
+    "name": "Philippines",
+    "aliases": [
+      "republic of the philippines",
+      "pilipinas"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦅🏝️🥭🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The Battle of Mactan in 1521 saw local forces defeat an expedition led by Ferdinand Magellan."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Chocolate Hills consist of more than a thousand similarly shaped grass-covered geological formations."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is an archipelago of more than 7,600 islands and operates under a presidential system."
+      }
+    ]
+  },
+  {
+    "name": "Poland",
+    "aliases": [
+      "republic of poland",
+      "rzeczpospolita polska",
+      "polska"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥟🦬🏰🎻"
+      },
+      {
+        "type": "History",
+        "hint": "The 1791 Constitution was one of the world's earliest modern written national constitutions."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Wieliczka Salt Mine contains underground chapels, sculptures, and enormous chambers carved entirely from salt."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was once governed by an elected monarchy in which noblemen selected their ruler."
+      }
+    ]
+  },
+  {
+    "name": "Portugal",
+    "aliases": [
+      "portuguese republic",
+      "república portuguesa"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐟⛵🍮🎸"
+      },
+      {
+        "type": "History",
+        "hint": "Its maritime explorers established a vast trading network during the Age of Discovery, reaching parts of Africa, Asia, and South America."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Livraria Bertrand, founded in 1732, is recognized as the world's oldest operating bookshop."
+      },
+      {
+        "type": "Politics",
+        "hint": "The 1974 Carnation Revolution peacefully ended decades of authoritarian rule."
+      }
+    ]
+  },
+  {
+    "name": "Qatar",
+    "aliases": [
+      "state of qatar",
+      "dawlat qatar"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🏎️🕌🦪"
+      },
+      {
+        "type": "History",
+        "hint": "Its traditional economy depended heavily on pearl diving before the discovery and development of petroleum and natural gas."
+      },
+      {
+        "type": "Fact",
+        "hint": "It possesses some of the world's largest proven natural gas reserves relative to its land area."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a hereditary monarchy ruled by an emir, with a consultative legislative body."
+      }
+    ]
+  },
+  {
+    "name": "Romania",
+    "aliases": [
+      "romania",
+      "românia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐻🏰🥐🌲"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient kingdom of Dacia fought against Roman expansion before becoming a Roman province in the second century CE."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Palace of the Parliament is among the world's largest administrative buildings by volume."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its 1989 revolution ended the communist dictatorship of Nicolae Ceaușescu."
+      }
+    ]
+  },
+  {
+    "name": "Russia",
+    "aliases": [
+      "russian federation",
+      "rossiya",
+      "rossiyskaya federatsiya"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐻❄️🚀🎻"
+      },
+      {
+        "type": "History",
+        "hint": "The 1917 revolutions ended centuries of imperial rule and led to the creation of the world's first socialist state."
+      },
+      {
+        "type": "Fact",
+        "hint": "It spans 11 time zones and is the world's largest country by land area."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a federal state with a powerful presidency and a bicameral national legislature."
+      }
+    ]
+  },
+  {
+    "name": "Rwanda",
+    "aliases": [
+      "republic of rwanda"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦍🌋☕🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Rwanda developed a centralized monarchy long before European colonization."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is famous for mountain gorilla conservation and carefully managed trekking experiences in protected forests."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has one of the world's highest proportions of women in its national parliament."
+      }
+    ]
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "aliases": [
+      "federation of saint christopher and nevis",
+      "st kitts and nevis"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🏝️🐒⛵"
+      },
+      {
+        "type": "History",
+        "hint": "Brimstone Hill Fortress was built by enslaved Africans and became a major British defensive stronghold in the Caribbean."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the smallest sovereign country in the Western Hemisphere by both area and population."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a two-island federation and a Commonwealth realm with a constitutional monarchy."
+      }
+    ]
+  },
+  {
+    "name": "Saint Lucia",
+    "aliases": [
+      "saint lucia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🏝️🍌🦜"
+      },
+      {
+        "type": "History",
+        "hint": "The island changed hands between British and French colonial powers so frequently that it became known as the Helen of the West Indies."
+      },
+      {
+        "type": "Fact",
+        "hint": "The twin volcanic peaks called the Pitons are among the Caribbean's most recognizable natural landmarks."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a Commonwealth realm and the only sovereign country named after a woman."
+      }
+    ]
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "aliases": [
+      "st vincent and the grenadines",
+      "saint vincent"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋⛵🐢🥥"
+      },
+      {
+        "type": "History",
+        "hint": "The Garifuna people emerged from the blending of Indigenous Caribbean communities and Africans, including communities displaced from this island."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Tobago Cays are a protected marine area famous for clear waters, coral reefs, and sea turtles."
+      },
+      {
+        "type": "Politics",
+        "hint": "It gained independence in 1979 while retaining the British monarch as head of state."
+      }
+    ]
+  },
+  {
+    "name": "Samoa",
+    "aliases": [
+      "independent state of samoa",
+      "western samoa"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌺🥥🏝️🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The Mau independence movement organized resistance against colonial administration during the early 20th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "In 2011, it skipped an entire calendar day by moving across the International Date Line to align its time zone with major trading partners."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1962, making it the first Pacific island nation to achieve independence in the modern era."
+      }
+    ]
+  },
+  {
+    "name": "San Marino",
+    "aliases": [
+      "republic of san marino",
+      "serenissima repubblica di san marino"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏰⛰️🧀🎨"
+      },
+      {
+        "type": "History",
+        "hint": "Its traditional founding dates to 301 CE, when a stonemason is said to have established a community on Mount Titano."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is one of the world's oldest surviving republics and is completely surrounded by another country."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has two heads of state, called Captains Regent, who serve overlapping six-month terms."
+      }
+    ]
+  },
+  {
+    "name": "Sao Tome and Principe",
+    "aliases": [
+      "democratic republic of sao tome and principe",
+      "são tomé and príncipe",
+      "sao tome"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍫🌴🐢🌋"
+      },
+      {
+        "type": "History",
+        "hint": "The islands became major centers of Portuguese sugar plantations and the transatlantic slave trade during the 16th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "The equator passes through a small island within its territory, marked by a monument."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is one of Africa's smallest sovereign states and operates as a semi-presidential republic."
+      }
+    ]
+  },
+  {
+    "name": "Saudi Arabia",
+    "aliases": [
+      "kingdom of saudi arabia",
+      "al-mamlakah al-arabiyah as-saudiyah"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🕌🌴☕"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Nabataean civilization created monumental rock-cut tombs at Hegra, a major archaeological site."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains the Rub' al Khali, one of the world's largest continuous sand deserts."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is an absolute monarchy whose ruling dynasty has governed since the modern kingdom was unified in 1932."
+      }
+    ]
+  },
+  {
+    "name": "Senegal",
+    "aliases": [
+      "republic of senegal",
+      "république du sénégal"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥁🐟🌴🦁"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Jolof was an influential political confederation in the region during the medieval period."
+      },
+      {
+        "type": "Fact",
+        "hint": "Lake Retba was once famous for its striking pink color, caused by salt-loving microorganisms."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has a long history of peaceful transfers of power through elections compared with many neighboring states."
+      }
+    ]
+  },
+  {
+    "name": "Serbia",
+    "aliases": [
+      "republic of serbia",
+      "srbija"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏰🎾🍇🥟"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Serbian Empire reached its height under Stefan Dušan in the 14th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Đavolja Varoš, or Devil's Town, contains unusual natural stone pillars formed through erosion."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was a founding member of the former Yugoslavia and became an independent state in 2006."
+      }
+    ]
+  },
+  {
+    "name": "Seychelles",
+    "aliases": [
+      "republic of seychelles"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐢🏝️🥥🐠"
+      },
+      {
+        "type": "History",
+        "hint": "The islands were uninhabited before European colonial settlement, although they were visited by maritime traders."
+      },
+      {
+        "type": "Fact",
+        "hint": "Aldabra Atoll contains one of the world's largest populations of giant tortoises."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is the smallest African country by population and operates as a presidential republic."
+      }
+    ]
+  },
+  {
+    "name": "Sierra Leone",
+    "aliases": [
+      "republic of sierra leone"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🏖️🥁🌴"
+      },
+      {
+        "type": "History",
+        "hint": "Freetown was established in 1792 as a settlement for formerly enslaved people arriving from North America and the Caribbean."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its name translates to Lion Mountains, inspired by the shape of the coastal mountains."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1961 and later experienced a devastating civil war that ended in 2002."
+      }
+    ]
+  },
+  {
+    "name": "Singapore",
+    "aliases": [
+      "republic of singapore",
+      "singapura"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🌆🍜🛳️"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient trading settlement of Temasek was an important maritime center long before modern urban development."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is one of the world's busiest container ports and has a famously strict approach to public cleanliness."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a city-state with a parliamentary system and four official languages."
+      }
+    ]
+  },
+  {
+    "name": "Slovakia",
+    "aliases": [
+      "slovak republic",
+      "slovenská republika"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏰⛰️🥟🐻"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Great Moravia Empire played an important role in the early political and cultural history of Central Europe."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has one of the highest concentrations of castles and castle ruins per capita in Europe."
+      },
+      {
+        "type": "Politics",
+        "hint": "It peacefully became independent in 1993 following the dissolution of Czechoslovakia."
+      }
+    ]
+  },
+  {
+    "name": "Slovenia",
+    "aliases": [
+      "republic of slovenia",
+      "slovenija"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐉🏞️🧀⛷️"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Counts of Celje became one of the most influential noble families in Central Europe."
+      },
+      {
+        "type": "Fact",
+        "hint": "Lake Bled features a tiny island with a church reached by traditional wooden boats."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1991 and was the first former Yugoslav republic to join the European Union."
+      }
+    ]
+  },
+  {
+    "name": "Solomon Islands",
+    "aliases": [
+      "solomon islands",
+      "solomons"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌴🛶🐠🪸"
+      },
+      {
+        "type": "History",
+        "hint": "The islands were the site of major Pacific battles during the Second World War, especially around Guadalcanal."
+      },
+      {
+        "type": "Fact",
+        "hint": "The country contains hundreds of islands and is home to communities with remarkable linguistic diversity."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a Commonwealth realm with a parliamentary system and a constitutional monarch."
+      }
+    ]
+  },
+  {
+    "name": "Somalia",
+    "aliases": [
+      "federal republic of somalia",
+      "somali republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🌴🕌🐆"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Ajuran Sultanate developed an extensive network of forts, wells, and trading settlements."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has the longest coastline of any mainland African country."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its federal system includes several member states with their own regional administrations."
+      }
+    ]
+  },
+  {
+    "name": "South Africa",
+    "aliases": [
+      "republic of south africa",
+      "rsa"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🦏🍇🏉"
+      },
+      {
+        "type": "History",
+        "hint": "The 1994 elections ended apartheid and brought the country's first fully inclusive democratic government to power."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has three capital cities, each serving a different branch of government."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has 12 official languages and one of the world's most diverse constitutional systems."
+      }
+    ]
+  },
+  {
+    "name": "South Korea",
+    "aliases": [
+      "republic of korea",
+      "rok",
+      "daehan minguk"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🎤🍜🐯🌸"
+      },
+      {
+        "type": "History",
+        "hint": "The Joseon dynasty ruled the peninsula for more than five centuries and introduced the Hangul writing system in the 15th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "It became a global leader in broadband internet infrastructure and competitive esports."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its president is directly elected, and the country has a single five-year presidential term with no immediate re-election."
+      }
+    ]
+  },
+  {
+    "name": "South Sudan",
+    "aliases": [
+      "republic of south sudan"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦒🐘🌾🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The long-running Sudanese civil wars eventually led to a 2005 peace agreement and a referendum on independence."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the world's youngest internationally recognized sovereign state, having gained independence in 2011."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has a transitional government that has repeatedly postponed its planned national elections."
+      }
+    ]
+  },
+  {
+    "name": "Spain",
+    "aliases": [
+      "kingdom of spain",
+      "reino de españa"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "💃🥘🐂🏰"
+      },
+      {
+        "type": "History",
+        "hint": "The 1492 fall of Granada ended centuries of Muslim political rule on the Iberian Peninsula."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has the world's second-largest number of UNESCO World Heritage Sites."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its parliamentary monarchy includes 17 autonomous communities with varying degrees of self-government."
+      }
+    ]
+  },
+  {
+    "name": "Sri Lanka",
+    "aliases": [
+      "democratic socialist republic of sri lanka",
+      "ceylon",
+      "sri lanka"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐘🍵🌴🦚"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Anuradhapura served as a major political and Buddhist center for more than a millennium."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is famous for producing Ceylon tea and contains the spectacular Sigiriya rock fortress."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became a republic in 1972, changing its former colonial-era name."
+      }
+    ]
+  },
+  {
+    "name": "Sudan",
+    "aliases": [
+      "republic of the sudan",
+      "sudanese republic"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🏜️🌴🏺"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Kush built pyramids at Meroë, many of which remain standing today."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains more ancient pyramids than Egypt, although many are smaller in size."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has experienced prolonged military rule and a devastating conflict between rival armed factions since 2023."
+      }
+    ]
+  },
+  {
+    "name": "Suriname",
+    "aliases": [
+      "republic of suriname",
+      "surinam"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦜🌳🍌🛶"
+      },
+      {
+        "type": "History",
+        "hint": "The Maroon communities descended from Africans who escaped slavery and established independent settlements in the rainforest."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the smallest sovereign country in South America by area and population."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is the only sovereign country in South America where Dutch is the official language."
+      }
+    ]
+  },
+  {
+    "name": "Sweden",
+    "aliases": [
+      "kingdom of sweden",
+      "sverige"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🫎❄️🧆🎶"
+      },
+      {
+        "type": "History",
+        "hint": "The Vasa warship sank on its maiden voyage in 1628 and was recovered almost completely preserved more than 300 years later."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Nobel Prizes are awarded annually here, except for the Peace Prize, which is presented in neighboring Norway."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has a constitutional monarchy and a unicameral parliament known as the Riksdag."
+      }
+    ]
+  },
+  {
+    "name": "Switzerland",
+    "aliases": [
+      "swiss confederation",
+      "schweiz",
+      "suisse",
+      "svizzera",
+      "svizra"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🧀🍫⛰️⌚"
+      },
+      {
+        "type": "History",
+        "hint": "The Battle of Morgarten in 1315 became an important symbol of the early confederation's independence."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has four national languages and more than 1,500 lakes."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its direct democracy allows citizens to vote regularly on national and local issues through referendums and popular initiatives."
+      }
+    ]
+  },
+  {
+    "name": "Syria",
+    "aliases": [
+      "syrian arab republic",
+      "suriya"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏛️🫒🕌🥙"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Palmyra became a wealthy oasis trading center and briefly formed an independent empire under Queen Zenobia."
+      },
+      {
+        "type": "Fact",
+        "hint": "The ancient settlement of Damascus is often described as one of the world's oldest continuously inhabited cities."
+      },
+      {
+        "type": "Politics",
+        "hint": "Following the fall of the Assad government in 2024, the country entered a transitional political period."
+      }
+    ]
+  },
+  {
+    "name": "Tajikistan",
+    "aliases": [
+      "republic of tajikistan",
+      "tojikiston"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏔️🐐🍇🧶"
+      },
+      {
+        "type": "History",
+        "hint": "The Samanid Empire flourished in the 9th and 10th centuries and became an important center of Persianate culture."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Pamir Mountains are often called the Roof of the World because of their extreme elevations."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a presidential republic that has been governed by the same president since 1994."
+      }
+    ]
+  },
+  {
+    "name": "Tanzania",
+    "aliases": [
+      "united republic of tanzania",
+      "tanganyika and zanzibar"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦒🦁🌋🐘"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient trading settlement of Kilwa Kisiwani became a wealthy Swahili maritime city connected to merchants across the Indian Ocean."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains Mount Kilimanjaro, the highest free-standing mountain in the world."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was formed in 1964 through the union of two previously separate independent states."
+      }
+    ]
+  },
+  {
+    "name": "Thailand",
+    "aliases": [
+      "kingdom of thailand",
+      "siam",
+      "prathet thai"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐘🛕🥭🍜"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Sukhothai is often regarded as an early foundation of the modern national state."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the only Southeast Asian country that was never formally colonized by a European power."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a constitutional monarchy that has experienced numerous military coups throughout its modern history."
+      }
+    ]
+  },
+  {
+    "name": "Timor-Leste",
+    "aliases": [
+      "east timor",
+      "democratic republic of timor-leste",
+      "timor lorosae"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "☕🐊🏝️🌺"
+      },
+      {
+        "type": "History",
+        "hint": "The 1999 independence referendum resulted in overwhelming support for ending Indonesian administration."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its traditional creation story features a giant crocodile whose body became the island itself."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became the first new sovereign state of the 21st century when it gained independence in 2002."
+      }
+    ]
+  },
+  {
+    "name": "Togo",
+    "aliases": [
+      "togolese republic",
+      "république togolaise"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥁🌴🦜🌾"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient trading networks of the Ewe and other communities shaped the region long before European colonial rule."
+      },
+      {
+        "type": "Fact",
+        "hint": "The country has a narrow shape stretching from the Gulf of Guinea deep into the West African interior."
+      },
+      {
+        "type": "Politics",
+        "hint": "A constitutional reform in 2024 changed its political system toward a parliamentary model."
+      }
+    ]
+  },
+  {
+    "name": "Tonga",
+    "aliases": [
+      "kingdom of tonga",
+      "tonga islands"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐋🏝️🥥🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The Tuʻi Tonga maritime empire once extended its influence across a vast area of the Pacific."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the only Pacific island monarchy that has never been formally colonized."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its monarchy became a constitutional system following major political reforms in 2010."
+      }
+    ]
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "aliases": [
+      "republic of trinidad and tobago",
+      "trinidad & tobago"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🥁🎭🌴🦜"
+      },
+      {
+        "type": "History",
+        "hint": "The 1881 Canboulay Riots helped shape the development of modern carnival traditions and cultural resistance."
+      },
+      {
+        "type": "Fact",
+        "hint": "Steelpan music originated here and remains the only major acoustic musical instrument invented in the 20th century."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became a republic in 1976 after previously being a Commonwealth realm."
+      }
+    ]
+  },
+  {
+    "name": "Tunisia",
+    "aliases": [
+      "tunisian republic",
+      "al-jumhuriyah at-tunisiyah"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏛️🌴🐪🫒"
+      },
+      {
+        "type": "History",
+        "hint": "Ancient Carthage became a powerful maritime empire and fought three major wars against Rome."
+      },
+      {
+        "type": "Fact",
+        "hint": "The ancient amphitheatre of El Jem is one of the best-preserved Roman arenas in the world."
+      },
+      {
+        "type": "Politics",
+        "hint": "The 2011 revolution sparked a wave of political uprisings across the Arab world."
+      }
+    ]
+  },
+  {
+    "name": "Turkey",
+    "aliases": [
+      "türkiye",
+      "republic of türkiye",
+      "republic of turkey"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🧿🕌🥙🧿"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Troy, associated with the legendary Trojan War, was located within its modern borders."
+      },
+      {
+        "type": "Fact",
+        "hint": "The ancient settlement of Göbekli Tepe contains monumental structures dating back more than 11,000 years."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its political system changed from a parliamentary republic to an executive presidential system in 2018."
+      }
+    ]
+  },
+  {
+    "name": "Turkmenistan",
+    "aliases": [
+      "republic of turkmenistan",
+      "türkmenistan"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐎🐪🔥🏜️"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient city of Merv was one of the largest and most influential urban centers along the Silk Road."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Darvaza gas crater, nicknamed the Gates of Hell, has burned continuously for decades."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is one of the world's most tightly controlled states, with a highly centralized political system."
+      }
+    ]
+  },
+  {
+    "name": "Tuvalu",
+    "aliases": [
+      "tuvalu islands",
+      "ellice islands"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌊🏝️🐟🥥"
+      },
+      {
+        "type": "History",
+        "hint": "The islands were historically inhabited by Polynesian communities whose maritime traditions shaped their societies."
+      },
+      {
+        "type": "Fact",
+        "hint": "Its internet domain extension, .tv, has become a valuable source of national revenue."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is one of the world's most vulnerable countries to rising sea levels because much of its land sits only a few metres above sea level."
+      }
+    ]
+  },
+  {
+    "name": "Uganda",
+    "aliases": [
+      "republic of uganda"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦍🦁🌿🍌"
+      },
+      {
+        "type": "History",
+        "hint": "The Kingdom of Buganda developed a powerful centralized monarchy before British colonial administration."
+      },
+      {
+        "type": "Fact",
+        "hint": "The source region of the Nile River is associated with Lake Victoria, which borders the country."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has experienced long periods of military and authoritarian rule since gaining independence in 1962."
+      }
+    ]
+  },
+  {
+    "name": "Ukraine",
+    "aliases": [
+      "ukraine",
+      "ukrayina"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌻🌾🥟🐈"
+      },
+      {
+        "type": "History",
+        "hint": "The medieval Kyivan Rus federation was a major political and cultural center of Eastern Europe."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is often called the breadbasket of Europe because of its exceptionally fertile black soil."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its 1991 independence referendum received overwhelming public support following the dissolution of the Soviet Union."
+      }
+    ]
+  },
+  {
+    "name": "United Arab Emirates",
+    "aliases": [
+      "uae",
+      "emirates",
+      "al-imarat al-arabiyyah al-muttahidah"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏙️🐪🦅🛥️"
+      },
+      {
+        "type": "History",
+        "hint": "The pearling industry once formed the backbone of the coastal economy before the discovery of oil."
+      },
+      {
+        "type": "Fact",
+        "hint": "The Burj Khalifa is the world's tallest building, reaching more than 800 metres."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is a federation of seven hereditary emirates, each ruled by its own royal family."
+      }
+    ]
+  },
+  {
+    "name": "United Kingdom",
+    "aliases": [
+      "uk",
+      "great britain",
+      "britain",
+      "united kingdom of great britain and northern ireland",
+      "uk of great britain and northern ireland"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🎡☕👑🎭"
+      },
+      {
+        "type": "History",
+        "hint": "The Magna Carta of 1215 became an influential document in the development of constitutional government and limits on royal authority."
+      },
+      {
+        "type": "Fact",
+        "hint": "It contains the world's oldest underground railway system, opened in 1863."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its parliamentary system is based on an uncodified constitution built from laws, conventions, and historical documents."
+      }
+    ]
+  },
+  {
+    "name": "United States",
+    "aliases": [
+      "usa",
+      "us",
+      "united states of america",
+      "america",
+      "u.s.a."
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦅🍔🗽🎬"
+      },
+      {
+        "type": "History",
+        "hint": "The Louisiana Purchase of 1803 nearly doubled the country's territory through a major land acquisition."
+      },
+      {
+        "type": "Fact",
+        "hint": "It has the world's largest economy by nominal GDP and contains the enormous Grand Canyon."
+      },
+      {
+        "type": "Politics",
+        "hint": "Its constitution, adopted in 1787, is the world's oldest surviving written national constitution still in force."
+      }
+    ]
+  },
+  {
+    "name": "Uruguay",
+    "aliases": [
+      "oriental republic of uruguay",
+      "república oriental del uruguay"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🧉⚽🐄🏖️"
+      },
+      {
+        "type": "History",
+        "hint": "The 1828 Treaty of Montevideo established its independence following a conflict involving neighboring powers."
+      },
+      {
+        "type": "Fact",
+        "hint": "It became the first country to host and win the FIFA World Cup in 1930."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has one of Latin America's strongest traditions of secular government and social welfare policies."
+      }
+    ]
+  },
+  {
+    "name": "Uzbekistan",
+    "aliases": [
+      "republic of uzbekistan",
+      "ozbekiston"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🐪🕌🍇🧵"
+      },
+      {
+        "type": "History",
+        "hint": "Samarkand became a major center of the Timurid Empire under the ruler Timur in the 14th century."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is one of only two doubly landlocked countries in the world, meaning all its neighbors are also landlocked."
+      },
+      {
+        "type": "Politics",
+        "hint": "It was one of the republics of the Soviet Union before declaring independence in 1991."
+      }
+    ]
+  },
+  {
+    "name": "Vanuatu",
+    "aliases": [
+      "republic of vanuatu",
+      "new hebrides"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🌋🐠🥥🛶"
+      },
+      {
+        "type": "History",
+        "hint": "The Nagriamel movement became a major force in the independence struggle during the 1970s."
+      },
+      {
+        "type": "Fact",
+        "hint": "The island of Pentecost is famous for land diving, a traditional ritual that inspired modern bungee jumping."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1980 after a rare joint British-French colonial administration."
+      }
+    ]
+  },
+  {
+    "name": "Vatican City",
+    "aliases": [
+      "holy see",
+      "state of the vatican city",
+      "stato della città del vaticano",
+      "vatican"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "⛪🎨🗝️🕊️"
+      },
+      {
+        "type": "History",
+        "hint": "The Lateran Treaty of 1929 established its sovereignty and resolved a long-standing dispute between the papacy and the Italian state."
+      },
+      {
+        "type": "Fact",
+        "hint": "It is the world's smallest sovereign state by both area and population."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is an elective absolute monarchy in which the head of state is chosen by a council of senior religious officials."
+      }
+    ]
+  },
+  {
+    "name": "Venezuela",
+    "aliases": [
+      "bolivarian republic of venezuela",
+      "república bolivariana de venezuela"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦜🌊🌴🥟"
+      },
+      {
+        "type": "History",
+        "hint": "Simón Bolívar led major independence campaigns that helped liberate several South American territories from Spanish rule."
+      },
+      {
+        "type": "Fact",
+        "hint": "Angel Falls is the world's tallest uninterrupted waterfall, dropping from a height of nearly one kilometre."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has the world's largest proven oil reserves, although economic and political crises have severely affected production."
+      }
+    ]
+  },
+  {
+    "name": "Vietnam",
+    "aliases": [
+      "socialist republic of vietnam",
+      "viet nam"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🍜🛵🌾🐉"
+      },
+      {
+        "type": "History",
+        "hint": "The Trung Sisters led an uprising against Chinese rule in the first century CE and remain celebrated historical figures."
+      },
+      {
+        "type": "Fact",
+        "hint": "The enormous Son Doong Cave contains its own underground ecosystem and is considered the world's largest known cave passage by volume."
+      },
+      {
+        "type": "Politics",
+        "hint": "It is governed by a single ruling communist party and operates a socialist-oriented market economy."
+      }
+    ]
+  },
+  {
+    "name": "Yemen",
+    "aliases": [
+      "republic of yemen",
+      "al-jumhuriyah al-yamaniyah"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🏜️🕌🐪☕"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Saba became famous for its wealth, incense trade, and association with the legendary Queen of Sheba."
+      },
+      {
+        "type": "Fact",
+        "hint": "The island of Socotra contains extraordinary endemic plants, including the distinctive dragon's blood tree."
+      },
+      {
+        "type": "Politics",
+        "hint": "It has faced prolonged civil conflict since 2014, leaving competing authorities controlling different parts of the country."
+      }
+    ]
+  },
+  {
+    "name": "Zambia",
+    "aliases": [
+      "republic of zambia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🐘🌊🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The ancient Kingdom of Mwene Mutapa controlled important gold and ivory trading networks across southeastern Africa."
+      },
+      {
+        "type": "Fact",
+        "hint": "Victoria Falls, shared with a neighboring country, is one of the world's largest and most spectacular waterfalls."
+      },
+      {
+        "type": "Politics",
+        "hint": "It became independent in 1964 and experienced a peaceful democratic transfer of presidential power in 1991."
+      }
+    ]
+  },
+  {
+    "name": "Zimbabwe",
+    "aliases": [
+      "republic of zimbabwe",
+      "rhodesia",
+      "southern rhodesia"
+    ],
+    "clues": [
+      {
+        "type": "Emoji (Culture)",
+        "hint": "🦁🗿🌳🥁"
+      },
+      {
+        "type": "History",
+        "hint": "The Great Zimbabwe ruins were built by a powerful medieval civilization and became an important center of regional gold trade."
+      },
+      {
+        "type": "Fact",
+        "hint": "The country once issued a banknote denomination of 100 trillion during its period of extreme hyperinflation."
+      },
+      {
+        "type": "Politics",
+        "hint": "It adopted a new constitution in 2013, replacing the previous framework established after independence in 1980."
+      }
+    ]
+  }
+]
